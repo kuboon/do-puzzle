@@ -13,7 +13,7 @@
 
 /** The viewport meta for a play screen. */
 export const NO_ZOOM_VIEWPORT =
-  "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no";
+  "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, interactive-widget=resizes-content";
 
 /**
  * Turns zoom off for the whole document until `signal` aborts — an island passes its own
